@@ -1,0 +1,1 @@
+Faça um pull do arquivo,certifique-se de ter  o node instalado e execute no cli usando o comando node "nome do arquivo
